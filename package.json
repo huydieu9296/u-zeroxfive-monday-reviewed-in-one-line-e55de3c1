@@ -1,0 +1,1 @@
+{"description": "Monday, Reviewed in One Line \u2014 a one-line entry (make.fun bounty entry)", "license": "MIT", "main": "main.ts", "name": "u-zeroxfive-monday-reviewed-in-one-line-e55de3c1", "scripts": {"start": "node main.ts"}, "type": "module", "version": "1.0.0"}
